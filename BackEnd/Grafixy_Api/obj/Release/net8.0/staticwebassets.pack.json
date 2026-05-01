@@ -1,0 +1,29 @@
+{
+  "Files": [
+    {
+      "Id": "C:\\Users\\prohy\\OneDrive\\Desktop\\testing_ENV\\BackEnd_Tasasmem_Final\\Grafixy\\Grafixy_Api\\wwwroot\\uploads\\ce0f9c43-82dd-4f34-a5b1-923c34b40aad.png",
+      "PackagePath": "staticwebassets\\uploads\\ce0f9c43-82dd-4f34-a5b1-923c34b40aad.png"
+    },
+    {
+      "Id": "obj\\Release\\net8.0\\staticwebassets\\msbuild.Grafixy_Api.Microsoft.AspNetCore.StaticWebAssetEndpoints.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssetEndpoints.props"
+    },
+    {
+      "Id": "obj\\Release\\net8.0\\staticwebassets\\msbuild.Grafixy_Api.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Release\\net8.0\\staticwebassets\\msbuild.build.Grafixy_Api.props",
+      "PackagePath": "build\\Grafixy_Api.props"
+    },
+    {
+      "Id": "obj\\Release\\net8.0\\staticwebassets\\msbuild.buildMultiTargeting.Grafixy_Api.props",
+      "PackagePath": "buildMultiTargeting\\Grafixy_Api.props"
+    },
+    {
+      "Id": "obj\\Release\\net8.0\\staticwebassets\\msbuild.buildTransitive.Grafixy_Api.props",
+      "PackagePath": "buildTransitive\\Grafixy_Api.props"
+    }
+  ],
+  "ElementsToRemove": []
+}

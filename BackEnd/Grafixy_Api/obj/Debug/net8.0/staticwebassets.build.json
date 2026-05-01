@@ -1,0 +1,20 @@
+{
+  "Version": 1,
+  "Hash": "Us5rMqUKM6F81ynJ2i/mmMFtdaPxHiFdutN0ZlQFfCI=",
+  "Source": "Grafixy_Api",
+  "BasePath": "_content/Grafixy_Api",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [
+    {
+      "Name": "Grafixy_Api\\wwwroot",
+      "Source": "Grafixy_Api",
+      "ContentRoot": "C:\\Users\\prohy\\OneDrive\\Desktop\\testing_ENV\\BackEnd_Tasasmem_Final\\Grafixy\\Grafixy_Api\\wwwroot\\",
+      "BasePath": "_content/Grafixy_Api",
+      "Pattern": "**"
+    }
+  ],
+  "Assets": [],
+  "Endpoints": []
+}

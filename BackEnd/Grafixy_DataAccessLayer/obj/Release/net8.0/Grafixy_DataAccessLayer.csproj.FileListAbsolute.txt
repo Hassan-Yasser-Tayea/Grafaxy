@@ -1,0 +1,12 @@
+C:\Users\prohy\OneDrive\Desktop\testing_ENV\BackEnd_Tasasmem_Final\Grafixy\Grafixy_DataAccessLayer\bin\Release\net8.0\Grafixy_DataAccessLayer.deps.json
+C:\Users\prohy\OneDrive\Desktop\testing_ENV\BackEnd_Tasasmem_Final\Grafixy\Grafixy_DataAccessLayer\bin\Release\net8.0\Grafixy_DataAccessLayer.dll
+C:\Users\prohy\OneDrive\Desktop\testing_ENV\BackEnd_Tasasmem_Final\Grafixy\Grafixy_DataAccessLayer\bin\Release\net8.0\Grafixy_DataAccessLayer.pdb
+C:\Users\prohy\OneDrive\Desktop\testing_ENV\BackEnd_Tasasmem_Final\Grafixy\Grafixy_DataAccessLayer\obj\Release\net8.0\Grafixy_DataAccessLayer.csproj.AssemblyReference.cache
+C:\Users\prohy\OneDrive\Desktop\testing_ENV\BackEnd_Tasasmem_Final\Grafixy\Grafixy_DataAccessLayer\obj\Release\net8.0\Grafixy_DataAccessLayer.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\prohy\OneDrive\Desktop\testing_ENV\BackEnd_Tasasmem_Final\Grafixy\Grafixy_DataAccessLayer\obj\Release\net8.0\Grafixy_DataAccessLayer.AssemblyInfoInputs.cache
+C:\Users\prohy\OneDrive\Desktop\testing_ENV\BackEnd_Tasasmem_Final\Grafixy\Grafixy_DataAccessLayer\obj\Release\net8.0\Grafixy_DataAccessLayer.AssemblyInfo.cs
+C:\Users\prohy\OneDrive\Desktop\testing_ENV\BackEnd_Tasasmem_Final\Grafixy\Grafixy_DataAccessLayer\obj\Release\net8.0\Grafixy_DataAccessLayer.csproj.CoreCompileInputs.cache
+C:\Users\prohy\OneDrive\Desktop\testing_ENV\BackEnd_Tasasmem_Final\Grafixy\Grafixy_DataAccessLayer\obj\Release\net8.0\Grafixy_DataAccessLayer.dll
+C:\Users\prohy\OneDrive\Desktop\testing_ENV\BackEnd_Tasasmem_Final\Grafixy\Grafixy_DataAccessLayer\obj\Release\net8.0\refint\Grafixy_DataAccessLayer.dll
+C:\Users\prohy\OneDrive\Desktop\testing_ENV\BackEnd_Tasasmem_Final\Grafixy\Grafixy_DataAccessLayer\obj\Release\net8.0\Grafixy_DataAccessLayer.pdb
+C:\Users\prohy\OneDrive\Desktop\testing_ENV\BackEnd_Tasasmem_Final\Grafixy\Grafixy_DataAccessLayer\obj\Release\net8.0\ref\Grafixy_DataAccessLayer.dll

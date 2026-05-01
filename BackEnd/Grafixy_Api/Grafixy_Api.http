@@ -1,0 +1,6 @@
+@Grafixy_Api_HostAddress = https://grafixy.runasp.net
+
+GET {{Grafixy_Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

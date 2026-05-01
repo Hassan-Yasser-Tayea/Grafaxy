@@ -1,0 +1,125 @@
+{
+  "Version": 1,
+  "Hash": "jDRqT9Do6FY7H330nEZuMVyx/bPqaqDUyMF8nAWLN0o=",
+  "Source": "Grafixy_Api",
+  "BasePath": "_content/Grafixy_Api",
+  "Mode": "Default",
+  "ManifestType": "Publish",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [
+    {
+      "Name": "Grafixy_Api\\wwwroot",
+      "Source": "Grafixy_Api",
+      "ContentRoot": "C:\\Users\\prohy\\OneDrive\\Desktop\\testing_ENV\\BackEnd_Tasasmem_Final\\Grafixy\\Grafixy_Api\\wwwroot\\",
+      "BasePath": "_content/Grafixy_Api",
+      "Pattern": "**"
+    }
+  ],
+  "Assets": [
+    {
+      "Identity": "C:\\Users\\prohy\\OneDrive\\Desktop\\testing_ENV\\BackEnd_Tasasmem_Final\\Grafixy\\Grafixy_Api\\wwwroot\\uploads\\ce0f9c43-82dd-4f34-a5b1-923c34b40aad.png",
+      "SourceId": "Grafixy_Api",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\prohy\\OneDrive\\Desktop\\testing_ENV\\BackEnd_Tasasmem_Final\\Grafixy\\Grafixy_Api\\wwwroot\\",
+      "BasePath": "_content/Grafixy_Api",
+      "RelativePath": "uploads/ce0f9c43-82dd-4f34-a5b1-923c34b40aad#[.{fingerprint}]?.png",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "pi765in3gj",
+      "Integrity": "b7d6BfCQb1CNcEOzoHvU3RXRwYTflzva7GG3UWmVHg8=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\uploads\\ce0f9c43-82dd-4f34-a5b1-923c34b40aad.png"
+    }
+  ],
+  "Endpoints": [
+    {
+      "Route": "uploads/ce0f9c43-82dd-4f34-a5b1-923c34b40aad.pi765in3gj.png",
+      "AssetFile": "C:\\Users\\prohy\\OneDrive\\Desktop\\testing_ENV\\BackEnd_Tasasmem_Final\\Grafixy\\Grafixy_Api\\wwwroot\\uploads\\ce0f9c43-82dd-4f34-a5b1-923c34b40aad.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "650941"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"b7d6BfCQb1CNcEOzoHvU3RXRwYTflzva7GG3UWmVHg8=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 24 Jul 2025 18:11:56 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "pi765in3gj"
+        },
+        {
+          "Name": "label",
+          "Value": "uploads/ce0f9c43-82dd-4f34-a5b1-923c34b40aad.png"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-b7d6BfCQb1CNcEOzoHvU3RXRwYTflzva7GG3UWmVHg8="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/ce0f9c43-82dd-4f34-a5b1-923c34b40aad.png",
+      "AssetFile": "C:\\Users\\prohy\\OneDrive\\Desktop\\testing_ENV\\BackEnd_Tasasmem_Final\\Grafixy\\Grafixy_Api\\wwwroot\\uploads\\ce0f9c43-82dd-4f34-a5b1-923c34b40aad.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "650941"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"b7d6BfCQb1CNcEOzoHvU3RXRwYTflzva7GG3UWmVHg8=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 24 Jul 2025 18:11:56 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-b7d6BfCQb1CNcEOzoHvU3RXRwYTflzva7GG3UWmVHg8="
+        }
+      ]
+    }
+  ]
+}
